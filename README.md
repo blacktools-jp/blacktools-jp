@@ -16,6 +16,22 @@ WordPressプラグインと、小さな自動化ツールの公開置き場で�
 
 有料製品のため、本体のソースコードはこのGitHubには置いていません。何ができるか、設定項目がどこまであるかは、マニュアルで先に全部確認できます。
 
+## 公開しているコード
+
+### CanvasSheet
+
+Canvas で描画する依存ゼロのスプレッドシートグリッド（ES Module）です。Excel 互換のコピー＆ペースト、変更追跡、権限制御、テーマを同梱しています。
+
+- https://github.com/blacktools-jp/CanvasSheet
+
+### insta-multi-account-manager
+
+Instagram の複数アカウントの素材ストック、予約投稿、自動投稿、インサイト分析を行う Web アプリです（Next.js + Supabase）。自社運用のために作った現行コードの公開で、動かすには自分の Meta アプリと Supabase が必要です。クローンしてすぐ動くものではありません。
+
+- https://github.com/blacktools-jp/insta-multi-account-manager
+
+どちらもライセンスは未設定です。
+
 ## これから
 
 止まっていた過去作も、今の環境に合わせて順番に直して更新していきます。
